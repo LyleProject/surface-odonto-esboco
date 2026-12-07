@@ -91,12 +91,12 @@ section{padding:clamp(64px,9vw,112px) 0;position:relative}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
 .logo img{height:44px;width:auto}
 .nav{display:flex;align-items:center;gap:4px}
-.nav a:not(.btn){font-family:var(--f-tit);font-weight:600;font-size:.95rem;text-decoration:none;padding:8px 12px;border-radius:999px;transition:background-color .2s,color .2s}
+.nav a:not(.btn){white-space:nowrap;font-family:var(--f-tit);font-weight:600;font-size:.95rem;text-decoration:none;padding:8px 12px;border-radius:999px;transition:background-color .2s,color .2s}
 .nav a:not(.btn):hover{background:var(--menta-bg);color:var(--menta-esc)}
 .nav .btn{padding:11px 20px;font-size:.95rem;margin-left:8px}
 .menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--menta-bg);cursor:pointer;align-items:center;justify-content:center;color:var(--tinta)}
 .menu-btn svg{width:22px;height:22px}
-@media (max-width:1020px){
+@media (max-width:1140px){
   .menu-btn{display:inline-flex}
   .nav{position:absolute;left:12px;right:12px;top:calc(100% + 6px);flex-direction:column;align-items:stretch;gap:2px;background:#fff;border-radius:24px;padding:14px;box-shadow:var(--sombra);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
   .nav.aberto{opacity:1;visibility:visible;transform:none}
@@ -152,7 +152,7 @@ section{padding:clamp(64px,9vw,112px) 0;position:relative}
 .guirlanda{display:none;position:absolute;left:0;right:0;top:76px;height:46px;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='46' viewBox='0 0 200 46'%3E%3Cpath d='M0 4 Q50 30 100 4 T200 4' fill='none' stroke='%239FD3C4' stroke-width='2'/%3E%3Ccircle cx='50' cy='24' r='6' fill='%23F2AFC2'/%3E%3Ccircle cx='150' cy='24' r='6' fill='%239FD3C4'/%3E%3Cpath d='M100 8l1.8 4.6 4.7.3-3.6 3 1.2 4.6-4.1-2.6-4.1 2.6 1.2-4.6-3.6-3 4.7-.3z' fill='%23F2AFC2'/%3E%3Cpath d='M0 8l1.8 4.6 4.7.3-3.6 3 1.2 4.6L0 17.9M200 8l-1.8 4.6-4.7.3 3.6 3-1.2 4.6 4.1-2.6' fill='%239FD3C4'/%3E%3C/svg%3E") repeat-x center top;opacity:.9}
 [data-season=natal] .guirlanda{display:block}
 [data-season=natal] .hero .wrap.h{padding-top:38px}
-@media (max-width:1020px){.guirlanda{top:68px}}
+@media (max-width:1140px){.guirlanda{top:68px}}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
 #fx i{position:absolute;top:-20px;border-radius:50%;opacity:.55;animation:cai linear infinite}
 #fx i.e{border-radius:0;top:auto;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:brilha ease-in-out infinite}
